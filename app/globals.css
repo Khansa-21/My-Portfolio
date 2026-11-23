@@ -24,8 +24,8 @@ html[data-theme="light"] {
   --background: #f6f0e5;
   --foreground: #26191e;
   --muted: #6d5d5b;
-  --gold: #ae7b28;
-  --gold-light: #8c5c16;
+  --gold: #875713;
+  --gold-light: #70450f;
   --plum: #eee2e7;
   --surface: #fffaf2;
   --surface-strong: #f3e8dc;
@@ -114,7 +114,7 @@ html[data-theme="light"] [class*="text-[#F0CE86]"] {
 }
 
 html[data-theme="light"] [class*="text-[#D9AE5A]"] {
-  color: #9b681b !important;
+  color: #875713 !important;
 }
 
 html[data-theme="light"] [class*="border-[#D9AE5A]"] {
@@ -257,7 +257,7 @@ html[data-theme="light"] .footer-connect-link:hover {
 
 html[data-theme="light"] .footer-action-primary:hover,
 html[data-theme="light"] .whatsapp-fab:hover {
-  background: #ae7b28 !important;
+  background: #8c5c16 !important;
   color: #fffaf2 !important;
 }
 
@@ -1181,34 +1181,6 @@ html[data-theme="light"] #contact textarea:focus {
   text-transform: uppercase;
 }
 
-.project-tabs {
-  display: inline-flex;
-  gap: 0.35rem;
-  margin-top: 1.25rem;
-  border: 1px solid var(--line);
-  padding: 0.28rem;
-}
-
-.project-tabs button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  border: 0;
-  padding: 0.55rem 0.75rem;
-  background: transparent;
-  color: var(--muted);
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  cursor: pointer;
-}
-
-.project-tabs button.is-active {
-  background: var(--gold);
-  color: var(--background);
-}
-
 .project-overview {
   display: grid;
   gap: 0.9rem;
@@ -1217,19 +1189,6 @@ html[data-theme="light"] #contact textarea:focus {
 
 .project-overview-copy {
   align-self: start;
-}
-
-.project-why-wide {
-  grid-column: 1 / -1;
-}
-
-.project-highlights {
-  display: grid;
-  gap: 0.35rem;
-  margin-top: 0.75rem;
-  color: var(--muted);
-  font-size: 0.82rem;
-  line-height: 1.5;
 }
 
 .project-stack {
@@ -1245,17 +1204,6 @@ html[data-theme="light"] #contact textarea:focus {
   line-height: 1.65;
 }
 
-.project-highlights li {
-  display: grid;
-  grid-template-columns: 0.6rem minmax(0, 1fr);
-  gap: 0.55rem;
-}
-
-.project-highlights li::before {
-  content: "•";
-  color: var(--gold);
-}
-
 .project-stack span {
   border: 1px solid var(--line);
   padding: 0.38rem 0.55rem;
@@ -1264,53 +1212,6 @@ html[data-theme="light"] #contact textarea:focus {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-}
-
-.project-system {
-  margin-top: 1.5rem;
-  border: 1px solid var(--line);
-  padding: 1.25rem;
-}
-
-.project-system-intro {
-  color: var(--muted);
-  font-size: 0.88rem;
-  line-height: 1.6;
-}
-
-.project-system-flow {
-  display: grid;
-  gap: 1rem;
-  margin-top: 1.5rem;
-}
-
-.project-system-node {
-  position: relative;
-  border: 1px solid var(--line);
-  padding: 1rem;
-  background: color-mix(in srgb, var(--surface-strong) 72%, transparent);
-}
-
-.project-system-node span {
-  color: var(--gold);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-}
-
-.project-system-node h4 {
-  margin-top: 0.55rem;
-  color: var(--foreground);
-  font-family: var(--font-display), Georgia, serif;
-  font-size: 1.35rem;
-  font-weight: 500;
-}
-
-.project-system-node p {
-  margin-top: 0.45rem;
-  color: var(--muted);
-  font-size: 0.82rem;
-  line-height: 1.6;
 }
 
 .project-detail-footer {
@@ -1375,64 +1276,10 @@ html[data-theme="light"] #contact textarea:focus {
   background: color-mix(in srgb, var(--gold) 10%, transparent);
 }
 
-@media (min-width: 700px) {
-  .project-overview {
-    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-    align-items: start;
-  }
-
-  .project-system-flow {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .project-system-node:not(:last-child)::after {
-    position: absolute;
-    top: 50%;
-    right: -1.35rem;
-    z-index: 2;
-    color: var(--gold);
-    content: "→";
-    font-size: 1.15rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  .project-archive {
-    padding: 6rem 4rem;
-  }
-
-  .project-shell {
-    grid-template-columns: minmax(14rem, 0.27fr) minmax(0, 0.73fr);
-  }
-
-  .project-index {
-    border-right: 1px solid var(--line);
-    border-bottom: 0;
-  }
-
-  .project-detail {
-    padding: 2.25rem;
-  }
-
-  .project-role {
-    text-align: right;
-  }
-}
-
-@media (max-width: 500px) {
-  .project-detail-footer {
-    flex-direction: column;
-  }
-
-  .project-links a {
-    justify-content: center;
-    width: 100%;
-  }
-}
-
 .project-why-glass {
   position: relative;
   overflow: hidden;
+  margin-top: 0.9rem;
   padding: 1px;
   background: linear-gradient(
     110deg,
@@ -1471,3 +1318,46 @@ html[data-theme="light"] #contact textarea:focus {
   content: "";
   pointer-events: none;
 }
+
+@media (min-width: 700px) {
+  .project-overview {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    align-items: start;
+  }
+
+}
+
+@media (min-width: 1024px) {
+  .project-archive {
+    padding: 6rem 4rem;
+  }
+
+  .project-shell {
+    grid-template-columns: minmax(14rem, 0.27fr) minmax(0, 0.73fr);
+  }
+
+  .project-index {
+    border-right: 1px solid var(--line);
+    border-bottom: 0;
+  }
+
+  .project-detail {
+    padding: 2.25rem;
+  }
+
+  .project-role {
+    text-align: right;
+  }
+}
+
+@media (max-width: 500px) {
+  .project-detail-footer {
+    flex-direction: column;
+  }
+
+  .project-links a {
+    justify-content: center;
+    width: 100%;
+  }
+}
+

@@ -22,8 +22,43 @@ const navItems = [
 ];
 
 export default function Home() {
+  const faqStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What technologies do you work with?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Khansa Ehsan works with React, Angular, TypeScript, Node.js, Express, MongoDB, SQL Server, Tailwind CSS, REST APIs, JWT authentication, Zod validation, and cloud deployment platforms.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What opportunities are you open to?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Khansa Ehsan is open to junior frontend or full-stack roles, internships, freelance work, and remote collaboration. She is based in Lahore, Pakistan.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What are you currently learning?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Khansa Ehsan is strengthening her Next.js, advanced TypeScript, Python, testing, and software-quality skills through practical work.",
+        },
+      },
+    ],
+  };
+
   return (
     <main className="min-h-screen overflow-hidden bg-transparent text-[#F6EEDF]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
+      />
       <HeroIntro />
 
       {/* Header */}

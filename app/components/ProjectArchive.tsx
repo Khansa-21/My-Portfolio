@@ -2,249 +2,9 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { ArrowUpRight, BookOpenText, Code2, Network } from "lucide-react";
-
-const projects = [
-  {
-    number: "01",
-    title: "University Resource Hub",
-    category: "Full-stack university booking system",
-    status: "Portfolio project · Live demo",
-    role: "Solo developer",
-    description:
-      "A booking system for university labs and shared equipment with availability checks, approvals, waitlists, training rules, and QR check-in.",
-    whyItMatters:
-      "Designed to replace manual booking records with a clearer process for finding, reserving, approving, and checking in to shared resources.",
-
-    systemDetails: [
-      [
-        "Core logic",
-        "The API checks roles, training eligibility, booking duration, and time overlap before a reservation is approved or queued.",
-      ],
-      [
-        "Outcome",
-        "A deployed portfolio demo with the frontend on Vercel, backend on Azure App Service, and Azure SQL Database.",
-      ],
-    ],
-    image: "/projects/resource-hub-home.png",
-    imageAlt:
-      "University Resource Hub homepage for booking labs and equipment.",
-    liveUrl: "https://lab-booking-project.vercel.app/",
-    sourceUrl: "https://github.com/Khansa-21/lab-booking-project",
-    sourceLabel: "Source code",
-    stack: [
-      "Angular 22",
-      "SCSS",
-      "TypeScript",
-      "Express 5",
-      "SQL Server",
-      "Sequelize",
-      "Azure",
-    ],
-    highlights: [
-      "Student, teacher, and admin role-based access",
-      "Overlap validation, waitlist promotion, and no-show release",
-      "Training eligibility, QR check-in, and Brevo email flows",
-    ],
-    architecture: [
-      {
-        title: "Frontend",
-        detail: "Angular 22 application hosted on Vercel",
-      },
-      {
-        title: "Application API",
-        detail: "Express 5 and TypeScript backend on Azure App Service",
-      },
-      {
-        title: "Database",
-        detail: "Azure SQL Database accessed through Sequelize ORM",
-      },
-    ],
-    notes: ["Frontend on Vercel · API on Azure App Service"],
-  },
-
-  {
-    number: "02",
-    title: "Flowcodify",
-    category: "Final Year Project · Team project",
-    status: "Final-year team project · Live demo",
-    role: "Backend Developer",
-    description:
-      "A visual-to-code workspace that turns prompts, flowcharts, and wireframes into editable and previewable applications.",
-    whyItMatters:
-      "It helps turn an early visual idea into an editable starting point for a web application.",
-
-    systemDetails: [
-      [
-        "Core logic",
-        "Visual workspace requests are handled through backend services, authentication, data models, and AI integrations.",
-      ],
-      [
-        "Outcome",
-        "A live team project that supports prompt, flowchart, and wireframe workflows.",
-      ],
-    ],
-    image: "/projects/flowcodify-home.jpeg",
-    imageAlt: "Flowcodify homepage showing visual-to-code workspace features.",
-    liveUrl: "https://www.flowcodify.app/",
-    sourceUrl: "https://github.com/Khansa-21/Flowcodify-FYP",
-    sourceLabel: "Source code",
-    stack: [
-      "React",
-      "Tailwind CSS",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "Stripe",
-      "OpenAI API",
-    ],
-    highlights: [
-      "Prompt-to-code, flowchart-to-code, and wireframe-to-code workspaces",
-      "Authentication, GitHub integration, and project workspace support",
-      "Backend APIs, database models, AI integration and Payment gateway",
-    ],
-    architecture: [
-      {
-        title: "Workspace",
-        detail: "React and Vite client with visual editors and live previews",
-      },
-      {
-        title: "Application API",
-        detail: "Node.js and Express services for authentication and projects",
-      },
-      {
-        title: "Data and services",
-        detail: "MongoDB, OpenAI API, GitHub OAuth, and code runner support",
-      },
-    ],
-    notes: ["Backend development in a team project"],
-  },
-
-  {
-    number: "03",
-    title: "Subvio",
-    category: "Subscription tracker",
-    status: "Personal project · In development",
-    role: "Solo developer",
-    description:
-      "A subscription tracker for recording recurring services, reviewing spending, managing renewal dates, and sending reminders.",
-    whyItMatters:
-      "It helps users understand recurring costs and act before subscriptions renew or become overdue.",
-
-    systemDetails: [
-      [
-        "Core logic",
-        "The API manages subscriptions, protected sessions, payment webhooks, reminder workflows, and smart import review.",
-      ],
-      [
-        "Outcome",
-        "An MIT-licensed project in active development with Swagger and OpenAPI documentation included.",
-      ],
-    ],
-    image: "/projects/subvio-home.png",
-    imageAlt:
-      "Subvio subscription tracker homepage with dark and gold interface.",
-    liveUrl: null,
-    sourceUrl: "https://github.com/Khansa-21/SUBVIO",
-    sourceLabel: "Source code",
-    stack: [
-      "React",
-      "Tailwind CSS",
-      "Express 5",
-      "MongoDB",
-      "Stripe",
-      "Upstash",
-      "Arcjet",
-      "Swagger",
-    ],
-    highlights: [
-      "Subscription management, search, export, and smart import review",
-      "Stripe Checkout with server-side webhook handling",
-      "Renewal reminders, Brevo email, Arcjet protection, and Swagger docs",
-    ],
-    architecture: [
-      {
-        title: "Frontend",
-        detail: "React client with Redux state and protected dashboard routes",
-      },
-      {
-        title: "Application API",
-        detail: "Express 5 API with JWT in HTTP-only cookies",
-      },
-      {
-        title: "Data and services",
-        detail: "MongoDB, Stripe, Upstash, Brevo, Arcjet, and Swagger",
-      },
-    ],
-    notes: ["MIT licensed"],
-  },
-
-  {
-    number: "04",
-    title: "Brandless Watches",
-    category: "Frontend commerce experience",
-    status: "Personal project · Live demo",
-    role: "Solo frontend developer",
-    description:
-      "A polished watch storefront built around product discovery, a persistent cart, and a clear checkout journey.",
-    whyItMatters:
-      "It shows how a focused frontend can guide users from browsing products to placing an order without adding unnecessary complexity.",
-
-    notes: ["Solo frontend project · Live on Netlify"],
-
-    image: "/projects/brandless-watches.png",
-    imageAlt: "Brandless Watches storefront",
-    liveUrl: "https://watchbrand.netlify.app",
-    sourceUrl: "https://github.com/Khansa-21/brandless-watch-commerce",
-    sourceLabel: "Source code",
-
-    stack: ["React", "CSS", "React Context", "LocalStorage"],
-
-    highlights: [
-      "Search, category, brand, color, and price filters",
-      "Product pages with recommendations and purchase information",
-      "Persistent cart, checkout totals, and COD confirmation",
-      "Responsive layouts, theme switching, and WhatsApp order handoff",
-    ],
-
-    architecture: [
-      {
-        title: "Storefront",
-        detail:
-          "React pages handle product browsing, filtering, product details, and responsive layouts.",
-      },
-      {
-        title: "Cart state",
-        detail:
-          "React Context manages cart items, quantities, checkout totals, and order state.",
-      },
-      {
-        title: "Browser storage",
-        detail:
-          "LocalStorage keeps cart data and the selected color theme after a browser refresh.",
-      },
-    ],
-
-    systemDetails: [
-      [
-        "Frontend",
-        "React provides storefront pages, responsive layouts, and interface behavior.",
-      ],
-      [
-        "Product catalog",
-        "A local product data source supplies searchable products, categories, colors, brands, and prices.",
-      ],
-      [
-        "Cart state",
-        "React Context manages cart updates, quantity merging, calculated totals, and checkout information.",
-      ],
-      [
-        "Persistence",
-        "LocalStorage preserves the cart and theme preference without a database for this frontend demo.",
-      ],
-    ],
-  },
-];
+import Link from "next/link";
+import { ArrowUpRight, Code2 } from "lucide-react";
+import { projects } from "@/app/data/projects";
 
 const practiceProjects = [
   {
@@ -352,14 +112,12 @@ function PracticeDetail() {
 
 export default function ProjectArchive() {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [view, setView] = useState<"overview" | "system">("overview");
 
   const isPractice = activeIndex === projects.length;
   const project = projects[activeIndex] ?? projects[0];
 
   function selectProject(index: number) {
     setActiveIndex(index);
-    setView("overview");
   }
 
   return (
@@ -429,112 +187,46 @@ export default function ProjectArchive() {
                 </p>
               </div>
 
-              <div
-                className="project-tabs"
-                role="tablist"
-                aria-label="Project view"
-              >
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={view === "overview"}
-                  onClick={() => setView("overview")}
-                  className={view === "overview" ? "is-active" : ""}
-                >
-                  <BookOpenText size={15} aria-hidden="true" />
-                  Overview
-                </button>
+              <div className="project-overview">
+                <div className="relative aspect-video overflow-hidden border border-[var(--line)] bg-[#0e0a10]">
+                  <Image
+                    src={project.image}
+                    alt={project.imageAlt}
+                    fill
+                    loading="lazy"
+                    sizes="(min-width: 700px) 34vw, 100vw"
+                    className="h-full w-full object-cover object-top transition duration-500 hover:scale-[1.03]"
+                  />
 
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={view === "system"}
-                  onClick={() => setView("system")}
-                  className={view === "system" ? "is-active" : ""}
-                >
-                  <Network size={15} aria-hidden="true" />
-                  System design
-                </button>
+                  <span className="absolute bottom-3 left-3 border border-white/20 bg-black/70 px-3 py-2 text-[0.58rem] font-bold uppercase tracking-[0.13em] text-[#FFF8EA] backdrop-blur-md">
+                    {project.status}
+                  </span>
+                </div>
+
+                <div className="project-overview-copy">
+                  <p className="project-description">{project.description}</p>
+
+                  <div className="project-stack">
+                    {project.stack.map((item) => (
+                      <span key={item}>{item}</span>
+                    ))}
+                  </div>
+                </div>
               </div>
 
-              {view === "overview" ? (
-                <div className="project-overview">
-                  <div className="relative aspect-video overflow-hidden border border-[var(--line)] bg-[#0e0a10]">
-                    <Image
-                      src={project.image}
-                      alt={project.imageAlt}
-                      fill
-                      loading="eager"
-                      sizes="(min-width: 700px) 34vw, 100vw"
-                      className="h-full w-full object-cover object-top transition duration-500 hover:scale-[1.03]"
-                    />
+              <div className="project-why-glass">
+                <div className="project-why-glass-inner">
+                  <div className="relative border-l-2 border-[var(--gold)] pl-4">
+                    <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
+                      Why it matters
+                    </p>
 
-                    <span className="absolute bottom-3 left-3 border border-white/20 bg-black/70 px-3 py-2 text-[0.58rem] font-bold uppercase tracking-[0.13em] text-[#FFF8EA] backdrop-blur-md">
-                      {project.status}
-                    </span>
-                  </div>
-
-                  <div className="project-overview-copy">
-                    <p className="project-description">{project.description}</p>
-
-                    <ul className="project-highlights">
-                      {project.highlights.map((highlight) => (
-                        <li key={highlight}>{highlight}</li>
-                      ))}
-                    </ul>
-
-                    <div className="project-stack">
-                      {project.stack.map((item) => (
-                        <span key={item}>{item}</span>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="project-why-glass project-why-wide">
-                    <div className="project-why-glass-inner">
-                      <div className="relative border-l-2 border-[var(--gold)] pl-4">
-                        <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
-                          Why it matters
-                        </p>
-
-                        <p className="mt-1.5 text-sm leading-6 text-[var(--muted)]">
-                          {project.whyItMatters}
-                        </p>
-                      </div>
-                    </div>
+                    <p className="mt-1.5 text-sm leading-6 text-[var(--muted)]">
+                      {project.whyItMatters}
+                    </p>
                   </div>
                 </div>
-              ) : (
-                <div className="project-system">
-                  <p className="project-system-intro">
-                    A simplified view of the main layers used in this project.
-                  </p>
-
-                  <div className="project-system-flow">
-                    {project.architecture.map((layer, index) => (
-                      <div className="project-system-node" key={layer.title}>
-                        <span>0{index + 1}</span>
-                        <h4>{layer.title}</h4>
-                        <p>{layer.detail}</p>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="mt-5 grid gap-px border border-[var(--line)] bg-[var(--line)] sm:grid-cols-2">
-                    {project.systemDetails.map(([label, detail]) => (
-                      <div key={label} className="bg-[var(--surface)] p-5">
-                        <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
-                          {label}
-                        </p>
-
-                        <p className="mt-3 text-sm leading-6 text-[var(--muted)]">
-                          {detail}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
+              </div>
 
               <div className="project-detail-footer">
                 <div className="project-notes">
@@ -544,6 +236,14 @@ export default function ProjectArchive() {
                 </div>
 
                 <div className="project-links">
+                  <Link
+                    href={`/projects/${project.slug}`}
+                    className="project-source-link"
+                  >
+                    <span>Project details</span>
+                    <ArrowUpRight size={14} aria-hidden="true" />
+                  </Link>
+
                   {project.liveUrl && (
                     <a
                       href={project.liveUrl}

@@ -206,7 +206,7 @@ export default function SkillsConstellation() {
 
         </div>
 
-        <p className="mt-4 text-[0.65rem] uppercase tracking-[0.16em] text-[#C1B4B0]">
+        <p className="mt-4 hidden text-[0.65rem] uppercase tracking-[0.16em] text-[#C1B4B0] md:block">
           {activeCategory
             ? `Showing ${activeCategory} in the constellation. Select again to reset.`
             : "Select a card to filter the constellation below."}

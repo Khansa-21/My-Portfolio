@@ -3,14 +3,18 @@
 import { useEffect, useState } from "react";
 
 const nameLetters = "Khansa Ehsan".split("");
+let hasPlayedIntro = false;
 
 export default function HeroIntro() {
   const [hasStarted, setHasStarted] = useState(false);
   const [isLeaving, setIsLeaving] = useState(false);
-  const [isVisible, setIsVisible] = useState(true);
+  const [isVisible, setIsVisible] = useState(!hasPlayedIntro);
 
   useEffect(() => {
+    if (hasPlayedIntro) return;
+
     const frame = window.requestAnimationFrame(() => {
+      hasPlayedIntro = true;
       setHasStarted(true);
     });
 
@@ -57,7 +61,7 @@ export default function HeroIntro() {
           Portfolio / 2026
         </p>
 
-        <h1
+        <div
           aria-label="Khansa Ehsan"
           className={`font-display text-6xl leading-none tracking-tight text-[#F6EEDF] sm:text-8xl lg:text-9xl ${
             hasStarted ? "intro-name-glow" : ""
@@ -89,7 +93,7 @@ export default function HeroIntro() {
               </span>
             );
           })}
-        </h1>
+        </div>
 
         <div className="relative mx-auto mt-9 h-px w-full max-w-md bg-[#D9AE5A]/20">
           <span
