@@ -3,6 +3,8 @@ import AboutPanel from "./components/AboutPanel";
 import SkillsConstellation from "./components/SkillsConstellation";
 import ProjectArchive from "./components/ProjectArchive";
 import ThemeToggle from "./components/ThemeToggle";
+import MobileNavigation from "./components/MobileNavigation";
+import ContactForm from "./components/ContactForm";
 import {
   BriefcaseBusiness,
   Mail,
@@ -96,7 +98,8 @@ export default function Home() {
                 ))}
               </nav>
 
-              <div className="mr-1 flex items-center gap-5 sm:mr-2">
+              <div className="mr-1 flex items-center gap-3 sm:mr-2 sm:gap-5">
+                <MobileNavigation items={navItems} />
                 <ThemeToggle />
               </div>
             </div>
@@ -976,8 +979,8 @@ export default function Home() {
                     Opportunities
                   </p>
                   <p className="mt-2 text-sm text-[#F6EEDF]">
-                    Junior roles · Internships · Freelance projects ·
-                    Collaboration
+                    Full-stack roles · Frontend roles · Internships · Freelance
+                    projects
                   </p>
                 </div>
               </div>
@@ -1009,75 +1012,7 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Visual-only form */}
-            <div className="p-7 sm:p-9">
-              <p className="text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-[#D9AE5A]">
-                Write a message
-              </p>
-
-              <p className="mt-3 max-w-xl text-sm leading-6 text-[#C1B4B0]">
-                Share a role, collaboration idea, or project brief. Email is the
-                fastest way to reach me.
-              </p>
-
-              <div className="mt-9 grid gap-7 sm:grid-cols-2">
-                <label className="block">
-                  <span className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-[#C1B4B0]">
-                    Your name
-                  </span>
-                  <input
-                    type="text"
-                    placeholder="Your name"
-                    className="mt-3 w-full border-b border-[#D9AE5A]/25 bg-transparent px-0 py-3 text-sm text-[#F6EEDF] outline-none placeholder:text-[#C1B4B0]/60 focus:border-[#D9AE5A]"
-                  />
-                </label>
-
-                <label className="block">
-                  <span className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-[#C1B4B0]">
-                    Email address
-                  </span>
-                  <input
-                    type="email"
-                    placeholder="you@example.com"
-                    className="mt-3 w-full border-b border-[#D9AE5A]/25 bg-transparent px-0 py-3 text-sm text-[#F6EEDF] outline-none placeholder:text-[#C1B4B0]/60 focus:border-[#D9AE5A]"
-                  />
-                </label>
-              </div>
-
-              <label className="mt-7 block">
-                <span className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-[#C1B4B0]">
-                  Project scope or opportunity
-                </span>
-                <textarea
-                  rows={5}
-                  placeholder="Tell me what you are building or the role you have in mind..."
-                  className="mt-3 w-full resize-none border-b border-[#D9AE5A]/25 bg-transparent px-0 py-3 text-sm leading-6 text-[#F6EEDF] outline-none placeholder:text-[#C1B4B0]/60 focus:border-[#D9AE5A]"
-                />
-              </label>
-
-              <div className="mt-9 flex flex-wrap items-center justify-between gap-4">
-                <a
-                  href="mailto:itskhansaehsan@gmail.com"
-                  className="rounded-full border border-[#D9AE5A]/70 px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] text-[#F0CE86] transition hover:bg-[#D9AE5A] hover:text-[#140A18]"
-                >
-                  Send email ↗
-                </a>
-
-                <a
-                  href="https://wa.me/923075588497?text=Hi%20Khansa%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect."
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-[#D9AE5A]/30 px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] text-[#C1B4B0] transition hover:border-[#D9AE5A]/70 hover:text-[#F0CE86]"
-                >
-                  <MessageCircle size={15} strokeWidth={1.8} />
-                  WhatsApp
-                </a>
-
-                <p className="text-xs text-[#C1B4B0]">
-                  Usually responds within 24–48 hours.
-                </p>
-              </div>
-            </div>
+            <ContactForm />
           </div>
         </div>
       </section>
@@ -1096,8 +1031,8 @@ export default function Home() {
 
             <p className="mx-auto mt-6 max-w-xl text-sm leading-6 text-[#C1B4B0]">
               Thank you for taking the time to review my work. I am open to
-              junior frontend and full-stack roles, internships, freelance work,
-              and thoughtful collaboration.
+              full-stack and frontend opportunities, internships, freelance
+              projects, and thoughtful collaboration.
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-3">

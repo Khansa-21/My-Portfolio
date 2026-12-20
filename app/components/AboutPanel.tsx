@@ -36,7 +36,7 @@ export default function AboutPanel() {
             <div className="about-ledger-item">
               <BriefcaseBusiness aria-hidden="true" />
               <p>Availability</p>
-              <span>Junior full-stack roles · Internships · Remote</span>
+              <span>Full-stack roles · Internships · Remote work</span>
             </div>
           </div>
 

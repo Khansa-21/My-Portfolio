@@ -85,6 +85,10 @@ html[data-theme="light"] .nav-link:hover {
   color: #24161b;
 }
 
+html[data-theme="light"] .mobile-nav-panel {
+  background: rgba(255, 250, 242, 0.98);
+}
+
 html[data-theme="light"] .nav-theme {
   border-color: rgba(132, 89, 23, 0.52);
   color: #6f4612;
@@ -740,6 +744,13 @@ html[data-theme="light"] .whatsapp-fab:hover {
   background: rgba(27, 12, 32, 0.84);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
+}
+
+@media (max-width: 1023px) {
+  .nav-crystal,
+  .nav-crystal-inner {
+    clip-path: none;
+  }
 }
 
 .nav-link {

@@ -35,9 +35,9 @@ const bodyFont = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.khansaehsan.cv"),
-  title: "Khansa Ehsan | Junior Full-Stack Developer in Lahore",
+  title: "Khansa Ehsan | Full-Stack Developer in Lahore",
   description:
-    "Khansa Ehsan is a Lahore-based junior full-stack developer building web applications with React, Angular, Node.js, TypeScript, and SQL. Explore projects and experience.",
+    "Khansa Ehsan is a Lahore-based full-stack developer building web applications with React, Angular, Node.js, TypeScript, and SQL. Explore projects and experience.",
   keywords: [
     "Khansa Ehsan",
     "junior full-stack developer Lahore",
@@ -62,14 +62,14 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
     siteName: "Khansa Ehsan Portfolio",
-    title: "Khansa Ehsan | Junior Full-Stack Developer",
+    title: "Khansa Ehsan | Full-Stack Developer",
     description:
       "Explore Khansa Ehsan's web development projects and experience with React, Angular, Node.js, TypeScript, and SQL.",
     locale: "en_PK",
   },
   twitter: {
     card: "summary",
-    title: "Khansa Ehsan | Junior Full-Stack Developer",
+    title: "Khansa Ehsan | Full-Stack Developer",
     description:
       "Web development projects and experience with React, Angular, Node.js, TypeScript, and SQL.",
   },
@@ -90,7 +90,7 @@ export default function RootLayout({
         "@id": "https://www.khansaehsan.cv/#person",
         name: "Khansa Ehsan",
         url: "https://www.khansaehsan.cv/",
-        jobTitle: "Junior Full-Stack Developer",
+        jobTitle: "Full-Stack Developer",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Lahore",
