@@ -9,10 +9,11 @@ export default function ContactForm() {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const form = event.currentTarget;
     setIsSubmitting(true);
     setStatus("Sending your message...");
 
-    const formData = new FormData(event.currentTarget);
+    const formData = new FormData(form);
     const name = String(formData.get("name"));
     const email = String(formData.get("email"));
     const message = String(formData.get("message"));
@@ -35,7 +36,7 @@ export default function ContactForm() {
         return;
       }
 
-      event.currentTarget.reset();
+      form.reset();
       setStatus("Message sent successfully. You should receive a reply within 24–48 hours.");
     } catch {
       setStatus("Your message could not be sent. Please try again.");
