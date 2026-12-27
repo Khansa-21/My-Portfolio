@@ -84,7 +84,23 @@ export default function AboutPanel() {
           Experience
         </h3>
 
-        <div className="mt-6 grid gap-8 sm:grid-cols-2">
+        <div className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <article className="border-t border-[#D9AE5A]/35 pt-4">
+            <p className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-[#D9AE5A]">
+              December 2026
+            </p>
+            <h4 className="mt-2 font-display text-2xl text-[#F6EEDF]">
+              NEXLEVR
+            </h4>
+            <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-[#F0CE86]">
+              Agentic AI Developer Intern · Remote
+            </p>
+            <p className="mt-3 text-sm leading-6 text-[#C1B4B0]">
+              One-month, self-paced, task-based internship focused on Agentic
+              AI development. Certificate of completion awarded.
+            </p>
+          </article>
+
           <article className="border-t border-[#D9AE5A]/35 pt-4">
             <p className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-[#D9AE5A]">
               2025–2026
