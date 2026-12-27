@@ -251,4 +251,112 @@ export const projects: Project[] = [
       ],
     ],
   },
+  {
+    slug: "tech-daily-digest-agent",
+    number: "05",
+    title: "Tech Daily Digest Agent",
+    category: "RSS-powered digest · Python",
+    status: "NEXLEVR internship project",
+    role: "Developer · NEXLEVR internship",
+    description:
+      "A Python tool that reads five technology RSS feeds and writes a dated Markdown digest with story links and brand-post ideas.",
+    whyItMatters:
+      "It turns updates from multiple technology feeds into a readable, source-linked brief. Optional AI summaries build on the feed-based mode.",
+    systemDetails: [
+      [
+        "Input",
+        "Reads five technology RSS feeds and uses useful summaries supplied by the feeds by default.",
+      ],
+      [
+        "Output",
+        "Writes a five-story Markdown digest with source links and brand-post ideas; it does not publish to social accounts.",
+      ],
+    ],
+    image: "/projects/tech-daily-digest-agent.svg",
+    imageAlt:
+      "Illustrated cover showing technology feeds flowing into a daily digest.",
+    liveUrl: null,
+    sourceUrl: "https://github.com/Khansa-21/tech-daily-digest-agent",
+    sourceLabel: "Source code",
+    stack: [
+      "Python",
+      "RSS",
+      "Markdown",
+      "Gemini API (optional)",
+      "OpenAI API (optional)",
+    ],
+    highlights: [
+      "Collects stories from five technology RSS feeds",
+      "Creates a dated Markdown digest with story source links",
+      "Supports optional AI summaries and does not invent missing feed summaries",
+    ],
+    architecture: [
+      {
+        title: "Feed input",
+        detail: "Reads five technology RSS feeds and their available summaries.",
+      },
+      {
+        title: "Digest output",
+        detail:
+          "Generates a dated Markdown file with five stories, source links, and brand-post ideas.",
+      },
+      {
+        title: "Optional AI",
+        detail:
+          "Gemini or OpenAI can be enabled for AI-generated summaries; the default mode uses feed summaries.",
+      },
+    ],
+    notes: ["NEXLEVR internship project · Local CLI, no hosted demo"],
+  },
+  {
+    slug: "product-price-assistant",
+    number: "06",
+    title: "Product Price Assistant",
+    category: "AI tool calling · Python CLI",
+    status: "NEXLEVR internship project",
+    role: "Developer · NEXLEVR internship",
+    description:
+      "A Python CLI that answers product-price questions by asking Gemini to call a local catalog lookup instead of guessing prices.",
+    whyItMatters:
+      "Grounding price answers in a local product catalog keeps them tied to available data rather than model guesses.",
+    systemDetails: [
+      [
+        "Tool loop",
+        "Gemini can request the product lookup function; the script runs it and sends the result back to the model.",
+      ],
+      [
+        "Catalog",
+        "The lookup reads product names and prices from products.json and returns a match or a not-found result.",
+      ],
+    ],
+    image: "/projects/product-price-assistant.svg",
+    imageAlt:
+      "Illustrated cover showing a product-price question answered from a local catalog.",
+    liveUrl: null,
+    sourceUrl: "https://github.com/Khansa-21/product-price-assistant",
+    sourceLabel: "Source code",
+    stack: ["Python", "Google Gemini API", "Function calling", "JSON"],
+    highlights: [
+      "Uses Gemini function calling to request product-price lookups",
+      "Reads prices from a local products.json catalog",
+      "Returns catalog results to the model for a grounded final answer",
+    ],
+    architecture: [
+      {
+        title: "CLI",
+        detail: "Accepts a product-price question and starts the conversation.",
+      },
+      {
+        title: "Gemini",
+        detail:
+          "Chooses whether to request the available product lookup function.",
+      },
+      {
+        title: "Local catalog",
+        detail:
+          "Looks up product names and prices in products.json and returns the result.",
+      },
+    ],
+    notes: ["NEXLEVR internship project · Local CLI, no hosted demo"],
+  },
 ];

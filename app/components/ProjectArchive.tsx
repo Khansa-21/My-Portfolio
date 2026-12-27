@@ -29,7 +29,7 @@ const practiceProjects = [
 const archiveItems = [
   ...projects,
   {
-    number: "05",
+    number: "07",
     title: "Interface studies",
     status: "Earlier UI practice",
   },

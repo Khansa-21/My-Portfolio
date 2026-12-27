@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="30" x2="1110" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21142A"/>
+      <stop offset="1" stop-color="#100B18"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="660" y1="138" x2="1078" y2="525" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#302039"/>
+      <stop offset="1" stop-color="#1A1221"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1000" cy="320" r="280" fill="#E5B961" fill-opacity=".08"/>
+  <path d="M0 548.5h1200" stroke="#E5B961" stroke-opacity=".24"/>
+  <text x="78" y="92" fill="#E5B961" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">NEXLEVR / INTERNSHIP PROJECT</text>
+  <text x="78" y="232" fill="#F6EEDF" font-family="Georgia, serif" font-size="62" font-weight="700">Product Price</text>
+  <text x="78" y="305" fill="#F6EEDF" font-family="Georgia, serif" font-size="62" font-weight="700">Assistant</text>
+  <text x="80" y="362" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="23">Ask Gemini. Verify against the catalog.</text>
+  <rect x="80" y="425" width="370" height="48" rx="24" fill="#E5B961" fill-opacity=".14" stroke="#E5B961" stroke-opacity=".5"/>
+  <text x="108" y="456" fill="#F6EEDF" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">PYTHON · FUNCTION CALLING</text>
+  <rect x="650" y="122" width="460" height="390" rx="18" fill="url(#panel)" stroke="#E5B961" stroke-opacity=".4"/>
+  <circle cx="687" cy="158" r="6" fill="#E5B961"/>
+  <circle cx="710" cy="158" r="6" fill="#C1B4B0" fill-opacity=".5"/>
+  <circle cx="733" cy="158" r="6" fill="#C1B4B0" fill-opacity=".3"/>
+  <text x="680" y="210" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">QUESTION</text>
+  <text x="680" y="244" fill="#F6EEDF" font-family="Arial, sans-serif" font-size="20">How much is the desk lamp?</text>
+  <path d="M680 269h395" stroke="#F6EEDF" stroke-opacity=".14"/>
+  <text x="680" y="306" fill="#E5B961" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">CATALOG LOOKUP</text>
+  <rect x="680" y="325" width="395" height="58" rx="10" fill="#100B18" fill-opacity=".65"/>
+  <text x="700" y="360" fill="#F6EEDF" font-family="Consolas, monospace" font-size="16">products.json → desk lamp</text>
+  <path d="M680 402h395" stroke="#F6EEDF" stroke-opacity=".14"/>
+  <text x="680" y="442" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">GROUNDED ANSWER</text>
+  <text x="680" y="477" fill="#F6EEDF" font-family="Georgia, serif" font-size="25">Price from the catalog</text>
+  <text x="80" y="608" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">GEMINI TOOL CALL  /  LOCAL JSON DATA  /  CLI</text>
+</svg>

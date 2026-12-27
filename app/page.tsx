@@ -234,7 +234,7 @@ export default function Home() {
           </div>
 
           <div className="border-l border-[#D9AE5A] pl-4">
-            <p className="font-display text-4xl text-[#F6EEDF]">4</p>
+            <p className="font-display text-4xl text-[#F6EEDF]">6</p>
             <p className="mt-1 text-xs uppercase tracking-[0.16em] text-[#C1B4B0]">
               Featured projects
             </p>
