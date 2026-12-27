@@ -193,7 +193,7 @@ export default function ProjectArchive() {
                     src={project.image}
                     alt={project.imageAlt}
                     fill
-                    loading="lazy"
+                    loading="eager"
                     sizes="(min-width: 700px) 34vw, 100vw"
                     className="h-full w-full object-cover object-top transition duration-500 hover:scale-[1.03]"
                   />

@@ -118,32 +118,43 @@ const ringStartAngle: Record<OrbitRing, number> = {
   outer: -84,
 };
 
+const skillPositions = (() => {
+  const skillsByRing: Record<OrbitRing, Skill[]> = {
+    inner: [],
+    middle: [],
+    outer: [],
+  };
+
+  for (const skill of skills) {
+    skillsByRing[skill.ring].push(skill);
+  }
+
+  return Object.fromEntries(
+    Object.entries(skillsByRing).flatMap(([ring, ringSkills]) => {
+      const orbit = ring as OrbitRing;
+      const radius = ringRadius[orbit];
+      const startAngle = ringStartAngle[orbit];
+
+      return ringSkills.map((skill, index) => {
+        const angle = startAngle + (index / ringSkills.length) * 360;
+        const radians = (angle * Math.PI) / 180;
+
+        return [
+          skill.name,
+          {
+            left: `${(50 + radius * Math.cos(radians)).toFixed(3)}%`,
+            top: `${(50 + radius * Math.sin(radians)).toFixed(3)}%`,
+          },
+        ];
+      });
+    }),
+  ) as Record<string, { left: string; top: string }>;
+})();
+
 export default function SkillsConstellation() {
   const [activeCategory, setActiveCategory] = useState<SkillCategory | null>(
     null,
   );
-
-  function getSkillPosition(skill: Skill) {
-    const skillsOnSameRing = skills.filter((item) => item.ring === skill.ring);
-
-    const index = skillsOnSameRing.findIndex(
-      (item) => item.name === skill.name,
-    );
-
-    const angle =
-      ringStartAngle[skill.ring] + (index / skillsOnSameRing.length) * 360;
-
-    const angleInRadians = (angle * Math.PI) / 180;
-    const radius = ringRadius[skill.ring];
-
-    const left = 50 + radius * Math.cos(angleInRadians);
-    const top = 50 + radius * Math.sin(angleInRadians);
-
-    return {
-      left: `${left.toFixed(3)}%`,
-      top: `${top.toFixed(3)}%`,
-    };
-  }
 
   return (
     <div className="grid items-start gap-10 xl:grid-cols-[minmax(28rem,31rem)_minmax(34rem,1fr)] xl:gap-12">
@@ -272,7 +283,7 @@ export default function SkillsConstellation() {
           return (
             <span
               key={skill.name}
-              style={getSkillPosition(skill)}
+              style={skillPositions[skill.name]}
               className={`skill-node absolute z-10 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap font-semibold text-[#F6EEDF] transition duration-300 ${labelSize} ${
                 isHighlighted ? "opacity-100" : "opacity-20"
               }`}

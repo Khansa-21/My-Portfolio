@@ -6,55 +6,18 @@ import ThemeToggle from "./components/ThemeToggle";
 import MobileNavigation from "./components/MobileNavigation";
 import ContactForm from "./components/ContactForm";
 import {
+  faqStructuredData,
+  frequentlyAskedQuestions,
+  navigationItems,
+} from "./data/site-content";
+import {
   BriefcaseBusiness,
   Mail,
   MapPin,
   MessageCircle,
 } from "lucide-react";
 
-const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Work", href: "#projects" },
-  { label: "Approach", href: "#approach" },
-  { label: "Skills", href: "#skills" },
-  { label: "Journey", href: "#journey" },
-  { label: "Credentials", href: "#credentials" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
-];
-
 export default function Home() {
-  const faqStructuredData = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "What technologies do you work with?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Khansa Ehsan works with React, Angular, TypeScript, Node.js, Express, MongoDB, SQL Server, Tailwind CSS, REST APIs, JWT authentication, Zod validation, and cloud deployment platforms.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What opportunities are you open to?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Khansa Ehsan is open to junior frontend or full-stack roles, internships, freelance work, and remote collaboration. She is based in Lahore, Pakistan.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What are you currently learning?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Khansa Ehsan is strengthening her Next.js, advanced TypeScript, Python, testing, and software-quality skills through practical work.",
-        },
-      },
-    ],
-  };
-
   return (
     <main className="min-h-screen overflow-hidden bg-transparent text-[#F6EEDF]">
       <script
@@ -91,7 +54,7 @@ export default function Home() {
                 aria-label="Main navigation"
                 className="hidden items-center gap-4 lg:flex xl:gap-5"
               >
-                {navItems.map(({ label, href }) => (
+                {navigationItems.map(({ label, href }) => (
                   <a key={label} href={href} className="nav-link">
                     {label}
                   </a>
@@ -99,7 +62,7 @@ export default function Home() {
               </nav>
 
               <div className="mr-1 flex items-center gap-3 sm:mr-2 sm:gap-5">
-                <MobileNavigation items={navItems} />
+                <MobileNavigation items={navigationItems} />
                 <ThemeToggle />
               </div>
             </div>
@@ -872,50 +835,23 @@ export default function Home() {
           </div>
 
           <div className="border-t border-[#D9AE5A]/20">
-            <details className="group border-b border-[#D9AE5A]/20 py-6">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-display text-2xl text-[#F6EEDF]">
-                What technologies do you work with?
-                <span className="text-[#D9AE5A] transition group-open:rotate-45">
-                  +
-                </span>
-              </summary>
+            {frequentlyAskedQuestions.map(({ question, answer }) => (
+              <details
+                key={question}
+                className="group border-b border-[#D9AE5A]/20 py-6"
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-display text-2xl text-[#F6EEDF]">
+                  {question}
+                  <span className="text-[#D9AE5A] transition group-open:rotate-45">
+                    +
+                  </span>
+                </summary>
 
-              <p className="mt-4 max-w-2xl text-sm leading-6 text-[#C1B4B0]">
-                My core stack includes React, Angular, TypeScript, Node.js,
-                Express, MongoDB, SQL Server, Tailwind CSS, REST APIs, API
-                integrations, JWT authentication, Zod validation, and cloud
-                deployment platforms.
-              </p>
-            </details>
-
-            <details className="group border-b border-[#D9AE5A]/20 py-6">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-display text-2xl text-[#F6EEDF]">
-                What opportunities are you open to?
-                <span className="text-[#D9AE5A] transition group-open:rotate-45">
-                  +
-                </span>
-              </summary>
-
-              <p className="mt-4 max-w-2xl text-sm leading-6 text-[#C1B4B0]">
-                I am open to junior frontend or full-stack roles, internships,
-                freelance work, and remote collaboration. I am based in Lahore,
-                Pakistan.
-              </p>
-            </details>
-
-            <details className="group border-b border-[#D9AE5A]/20 py-6">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-display text-2xl text-[#F6EEDF]">
-                What are you currently learning?
-                <span className="text-[#D9AE5A] transition group-open:rotate-45">
-                  +
-                </span>
-              </summary>
-
-              <p className="mt-4 max-w-2xl text-sm leading-6 text-[#C1B4B0]">
-                I am strengthening my Next.js, advanced TypeScript, Python,
-                testing, and software-quality skills through practical work.
-              </p>
-            </details>
+                <p className="mt-4 max-w-2xl text-sm leading-6 text-[#C1B4B0]">
+                  {answer}
+                </p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
@@ -1077,14 +1013,11 @@ export default function Home() {
                 Explore
               </p>
               <div className="mt-4 grid grid-cols-2 gap-x-5 gap-y-2 text-xs text-[#C1B4B0]">
-                <a href="#about" className="footer-link">About</a>
-                <a href="#projects" className="footer-link">Work</a>
-                <a href="#approach" className="footer-link">Approach</a>
-                <a href="#skills" className="footer-link">Skills</a>
-                <a href="#journey" className="footer-link">Journey</a>
-                <a href="#credentials" className="footer-link">Credentials</a>
-                <a href="#faq" className="footer-link">FAQ</a>
-                <a href="#contact" className="footer-link">Contact</a>
+                {navigationItems.map(({ label, href }) => (
+                  <a key={href} href={href} className="footer-link">
+                    {label}
+                  </a>
+                ))}
               </div>
             </nav>
 

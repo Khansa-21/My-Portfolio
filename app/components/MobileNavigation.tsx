@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { Menu } from "lucide-react";
 
 type MobileNavigationProps = {
-  items: { label: string; href: string }[];
+  items: ReadonlyArray<{ label: string; href: string }>;
 };
 
 export default function MobileNavigation({ items }: MobileNavigationProps) {

@@ -36,6 +36,21 @@ html[data-theme="light"] {
   box-sizing: border-box;
 }
 
+a[href],
+button:not(:disabled),
+summary,
+[role="button"] {
+  cursor: pointer;
+  transition: filter 180ms ease;
+}
+
+a[href]:hover,
+button:not(:disabled):hover,
+summary:hover,
+[role="button"]:hover {
+  filter: brightness(1.12);
+}
+
 body {
   margin: 0;
   background:
