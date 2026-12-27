@@ -1,36 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
   <defs>
     <linearGradient id="bg" x1="70" y1="40" x2="1110" y2="660" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#27142F"/>
-      <stop offset="1" stop-color="#100B18"/>
+      <stop stop-color="#F4DFA9"/>
+      <stop offset="1" stop-color="#E5C77E"/>
     </linearGradient>
     <linearGradient id="glow" x1="750" y1="140" x2="1110" y2="540" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#E5B961" stop-opacity=".25"/>
-      <stop offset="1" stop-color="#E5B961" stop-opacity="0"/>
+      <stop stop-color="#8F6416" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#8F6416" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="675" fill="url(#bg)"/>
   <circle cx="956" cy="335" r="268" fill="url(#glow)"/>
-  <path d="M0 548.5h1200" stroke="#E5B961" stroke-opacity=".24"/>
-  <text x="78" y="92" fill="#E5B961" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">NEXLEVR / INTERNSHIP PROJECT</text>
-  <text x="78" y="235" fill="#F6EEDF" font-family="Georgia, serif" font-size="66" font-weight="700">Tech Daily</text>
-  <text x="78" y="310" fill="#F6EEDF" font-family="Georgia, serif" font-size="66" font-weight="700">Digest Agent</text>
-  <text x="80" y="366" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="23">Five feeds. One source-linked brief.</text>
-  <rect x="80" y="425" width="220" height="48" rx="24" fill="#E5B961" fill-opacity=".14" stroke="#E5B961" stroke-opacity=".5"/>
-  <text x="108" y="456" fill="#F6EEDF" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">PYTHON · RSS</text>
-  <rect x="680" y="115" width="430" height="385" rx="18" fill="#1A1221" stroke="#E5B961" stroke-opacity=".38"/>
-  <text x="718" y="161" fill="#E5B961" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">DAILY DIGEST</text>
-  <text x="718" y="201" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="16">5 technology sources</text>
-  <path d="M718 225h354" stroke="#F6EEDF" stroke-opacity=".14"/>
-  <circle cx="729" cy="263" r="5" fill="#E5B961"/>
-  <text x="748" y="269" fill="#F6EEDF" font-family="Arial, sans-serif" font-size="18" font-weight="700">Story summary</text>
-  <text x="748" y="293" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="14">Source link included</text>
-  <path d="M718 316h354" stroke="#F6EEDF" stroke-opacity=".1"/>
-  <circle cx="729" cy="354" r="5" fill="#E5B961"/>
-  <text x="748" y="360" fill="#F6EEDF" font-family="Arial, sans-serif" font-size="18" font-weight="700">Story summary</text>
-  <text x="748" y="384" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="14">Source link included</text>
-  <path d="M718 407h354" stroke="#F6EEDF" stroke-opacity=".1"/>
-  <rect x="718" y="432" width="195" height="34" rx="17" fill="#E5B961" fill-opacity=".14"/>
-  <text x="736" y="454" fill="#E5B961" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">MARKDOWN OUTPUT</text>
-  <text x="80" y="608" fill="#C1B4B0" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">RSS COLLECTION  /  SOURCE LINKS  /  OPTIONAL AI SUMMARIES</text>
+  <path d="M0 548.5h1200" stroke="#8F6416" stroke-opacity=".24"/>
+  <text x="78" y="92" fill="#8F6416" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">NEXLEVR / INTERNSHIP PROJECT</text>
+  <text x="78" y="235" fill="#38270A" font-family="Georgia, serif" font-size="66" font-weight="700">Tech Daily</text>
+  <text x="78" y="310" fill="#38270A" font-family="Georgia, serif" font-size="66" font-weight="700">Digest Agent</text>
+  <text x="80" y="366" fill="#6C5428" font-family="Arial, sans-serif" font-size="23">Five RSS feeds. One source-linked brief.</text>
+  <rect x="80" y="425" width="220" height="48" rx="24" fill="#8F6416" fill-opacity=".14" stroke="#8F6416" stroke-opacity=".5"/>
+  <text x="108" y="456" fill="#38270A" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">PYTHON / RSS</text>
+  <rect x="680" y="115" width="430" height="385" rx="18" fill="#D9B86D" stroke="#8F6416" stroke-opacity=".38"/>
+  <text x="718" y="161" fill="#8F6416" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">DAILY DIGEST</text>
+  <text x="718" y="201" fill="#6C5428" font-family="Arial, sans-serif" font-size="16">5 technology sources</text>
+  <path d="M718 225h354" stroke="#38270A" stroke-opacity=".14"/>
+  <circle cx="729" cy="263" r="5" fill="#8F6416"/>
+  <text x="748" y="269" fill="#38270A" font-family="Arial, sans-serif" font-size="18" font-weight="700">Story summary</text>
+  <text x="748" y="293" fill="#6C5428" font-family="Arial, sans-serif" font-size="14">Source link included</text>
+  <path d="M718 316h354" stroke="#38270A" stroke-opacity=".1"/>
+  <rect x="718" y="432" width="195" height="34" rx="17" fill="#8F6416" fill-opacity=".14"/>
+  <text x="736" y="454" fill="#8F6416" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">MARKDOWN OUTPUT</text>
+  <text x="80" y="608" fill="#6C5428" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">RSS COLLECTION  /  SOURCE LINKS  /  OPTIONAL AI SUMMARIES</text>
 </svg>
